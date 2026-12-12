@@ -1,4 +1,4 @@
-# InvoFlow — Freelancer Invoice & Expense Tracker
+# FreelanceLedger — Freelancer Invoice & Expense Tracker
 
 ![CI](https://github.com/hashim-imran/freelance-ledger-/actions/workflows/ci.yml/badge.svg)
 ![Next.js](https://img.shields.io/badge/Next.js-15-000000?logo=nextdotjs)

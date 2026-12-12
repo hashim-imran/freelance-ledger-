@@ -34,5 +34,5 @@ jobs:
 
       - name: Production build check
         env:
-          DATABASE_URL: "postgresql://postgres:postgres@localhost:5432/invoflow"
+          DATABASE_URL: "postgresql://postgres:postgres@localhost:5432/freelance_ledger"
         run: npm run build

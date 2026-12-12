@@ -41,7 +41,7 @@ export default function LoginPage() {
           <Receipt className="h-5 w-5" />
         </div>
         <span className="text-xl font-bold tracking-tight text-slate-900">
-          Invo<span className="text-emerald-600">Flow</span>
+          Freelance<span className="text-emerald-600">Ledger</span>
         </span>
       </Link>
 

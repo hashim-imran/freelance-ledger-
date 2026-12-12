@@ -19,7 +19,7 @@ export default function LandingPage() {
               <Receipt className="h-5 w-5" />
             </div>
             <span className="text-lg font-bold tracking-tight text-slate-900">
-              Invo<span className="text-emerald-600">Flow</span>
+              Freelance<span className="text-emerald-600">Ledger</span>
             </span>
           </Link>
           <div className="flex items-center gap-3">
@@ -149,7 +149,7 @@ export default function LandingPage() {
       </main>
 
       <footer className="border-t border-slate-200 bg-white py-6 text-center text-xs text-slate-500">
-        InvoFlow — Built by Hashim Imran with Next.js, Prisma &amp; PostgreSQL.
+        FreelanceLedger — Built by Hashim Imran with Next.js, Prisma &amp; PostgreSQL.
       </footer>
     </div>
   );

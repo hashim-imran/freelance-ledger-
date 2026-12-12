@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "InvoFlow — Freelancer Invoice & Expense Tracker",
+  title: "FreelanceLedger — Freelancer Invoice & Expense Tracker",
   description:
     "Create professional invoices, track client payments, manage business expenses, and monitor real-time net profit.",
 };

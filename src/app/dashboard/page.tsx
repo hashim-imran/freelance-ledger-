@@ -326,7 +326,7 @@ export default function DashboardPage() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `invoflow-expenses-${todayIso()}.csv`;
+    a.download = `freelance-ledger-expenses-${todayIso()}.csv`;
     a.click();
     URL.revokeObjectURL(url);
   }

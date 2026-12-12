@@ -1,6 +1,6 @@
 import { createHash, randomBytes, scryptSync, timingSafeEqual } from "crypto";
 
-export const SESSION_COOKIE_NAME = "invoflow_session";
+export const SESSION_COOKIE_NAME = "freelance_ledger_session";
 export const SESSION_TTL_DAYS = 7;
 
 const SCRYPT_KEYLEN = 64;

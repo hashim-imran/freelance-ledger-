@@ -1,16 +1,16 @@
 services:
   postgres:
     image: postgres:16-alpine
-    container_name: invoflow_db
+    container_name: freelance_ledger_db
     restart: unless-stopped
     environment:
       POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: invoflow_local_password
-      POSTGRES_DB: invoflow
+      POSTGRES_PASSWORD: freelance_ledger_local
+      POSTGRES_DB: freelance_ledger
     ports:
       - "5432:5432"
     volumes:
-      - invoflow_pgdata:/var/lib/postgresql/data
+      - freelance_ledger_pgdata:/var/lib/postgresql/data
 
 volumes:
-  invoflow_pgdata:
+  freelance_ledger_pgdata:
