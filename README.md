@@ -1,10 +1,14 @@
 # FreelanceLedger — Freelancer Invoice & Expense Tracker
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-freelance--ledger--tau.vercel.app-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://freelance-ledger-tau.vercel.app/)
+
 ![CI](https://github.com/hashim-imran/freelance-ledger-/actions/workflows/ci.yml/badge.svg)
 ![Next.js](https://img.shields.io/badge/Next.js-15-000000?logo=nextdotjs)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-6-2D3748?logo=prisma)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)
+
+🔗 **Live Application:** https://freelance-ledger-tau.vercel.app/
 
 A full-stack **Invoice, Client & Expense Management SaaS** built for freelancers and small agencies using **Next.js (App Router), TypeScript, Tailwind CSS, Prisma ORM, and PostgreSQL**.
 
