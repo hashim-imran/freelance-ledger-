@@ -1,6 +1,6 @@
 # InvoFlow — Freelancer Invoice & Expense Tracker
 
-![CI](https://github.com/hashim-imran/invoflow/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/hashim-imran/freelance-ledger-/actions/workflows/ci.yml/badge.svg)
 ![Next.js](https://img.shields.io/badge/Next.js-15-000000?logo=nextdotjs)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-6-2D3748?logo=prisma)
@@ -35,8 +35,8 @@ A full-stack **Invoice, Client & Expense Management SaaS** built for freelancers
 
 1. **Clone & install dependencies:**
    ```bash
-   git clone https://github.com/hashim-imran/invoflow.git
-   cd invoflow
+   git clone https://github.com/hashim-imran/freelance-ledger-.git
+   cd freelance-ledger-
    npm install
    ```
 
