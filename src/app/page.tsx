@@ -47,7 +47,7 @@ export default function LandingPage() {
               <ShieldCheck className="h-3.5 w-3.5" />
               Built for Freelancers &amp; Small Agencies
             </span>
-            <h1 className="font-display mt-6 text-4xl font-bold tracking-tight text-emerald-700 sm:text-6xl">
+            <h1 className="font-display mt-6 text-4xl font-bold tracking-tight text-slate-900 sm:text-6xl">
               Invoicing &amp; Profit Tracking, Without the Spreadsheets
             </h1>
             <p className="mt-6 text-base leading-relaxed text-slate-600 sm:text-lg">
