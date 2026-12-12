@@ -40,8 +40,8 @@ export default function LoginPage() {
         <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-600 text-white shadow-sm">
           <Receipt className="h-5 w-5" />
         </div>
-        <span className="text-xl font-bold tracking-tight text-slate-900">
-          Freelance<span className="text-emerald-600">Ledger</span>
+        <span className="font-display text-xl font-bold tracking-tight text-emerald-700">
+          FreelanceLedger
         </span>
       </Link>
 

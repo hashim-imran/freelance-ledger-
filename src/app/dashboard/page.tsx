@@ -213,11 +213,22 @@ export default function DashboardPage() {
 
   useEffect(() => {
     void loadData();
+    const handlePageShow = (event: PageTransitionEvent) => {
+      if (event.persisted) {
+        setLoading(true);
+        setData(null);
+        void loadData();
+      }
+    };
+    window.addEventListener("pageshow", handlePageShow);
+    return () => window.removeEventListener("pageshow", handlePageShow);
   }, [loadData]);
 
   async function handleLogout() {
+    setData(null);
+    setLoading(true);
     await fetch("/api/auth/logout", { method: "POST", credentials: "include" });
-    window.location.assign("/login");
+    window.location.replace("/login");
   }
 
   async function handleSaveProfile(e: FormEvent) {
@@ -466,8 +477,8 @@ export default function DashboardPage() {
             <Receipt className="h-5 w-5" />
           </div>
           <div>
-            <p className="text-base font-bold tracking-tight text-white">
-              Freelance<span className="text-emerald-400">Ledger</span>
+            <p className="font-display text-base font-bold tracking-tight text-white">
+              FreelanceLedger
             </p>
             <p className="truncate text-[11px] text-slate-400">{data.user.businessName}</p>
           </div>
@@ -535,8 +546,8 @@ export default function DashboardPage() {
                 <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-600 text-white">
                   <Receipt className="h-4 w-4" />
                 </div>
-                <span className="text-sm font-bold text-white">
-                  Freelance<span className="text-emerald-400">Ledger</span>
+                <span className="font-display text-sm font-bold text-white">
+                  FreelanceLedger
                 </span>
               </div>
               <button
